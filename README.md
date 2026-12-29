@@ -2,6 +2,8 @@
 
 A real-time collaborative drawing canvas built using the raw HTML Canvas API, Node.js, and WebSockets (Socket.io).
 
+Live Link: https://collaborative-canvas-jn01.onrender.com/
+
 ---
 
 ## Setup Instructions
@@ -42,7 +44,7 @@ http://localhost:3000
 
 ## Time Spent on the Project
 
-Approximately 12–15 hours including:
+Approximately 12â€“15 hours including:
 - System design
 - Canvas rendering
 - WebSocket protocol
